@@ -1,1 +1,1 @@
-https://github.com/OpenHD/Open.HD/releases/download/2.0.0rc7/Open.HD-2.0.0rc7-stretch.img.gz
+https://github.com/sjPlot/Zettelkasten/releases/download/v3.3.1.9/Zettelkasten-3.3.1.9.exe
