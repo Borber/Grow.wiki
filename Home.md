@@ -1,1 +1,1 @@
-https://github.com/sjPlot/Zettelkasten/releases/download/v3.3.1.9/Zettelkasten-3.3.1.9.exe
+https://github.com/Zettlr/Zettlr/releases/download/v1.7.5/Zettlr-1.7.5-arm64.exe
