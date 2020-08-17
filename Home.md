@@ -1,1 +1,1 @@
-https://github.com/Zettlr/Zettlr/releases/download/v1.7.5/Zettlr-1.7.5-arm64.exe
+https://github.com/Zettlr/Zettlr/releases/download/v1.7.5/Zettlr-1.7.5.dmg
