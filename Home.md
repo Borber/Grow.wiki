@@ -1,1 +1,1 @@
-https://dynalist.io/standalone/download?file=Dynalist%20Setup.exe
+https://www.bitqueues.com/download/2264/
