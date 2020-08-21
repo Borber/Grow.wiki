@@ -1,1 +1,1 @@
-https://github.com/Borber/nacos.git
+https://codeload.github.com/Borber/nacos/zip/develop
