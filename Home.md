@@ -1,1 +1,1 @@
-https://www.bitqueues.com/download/2264/
+git@github.com:Borber/nacos.git
