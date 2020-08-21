@@ -1,1 +1,1 @@
-git@github.com:Borber/nacos.git
+https://github.com/Borber/nacos.git
