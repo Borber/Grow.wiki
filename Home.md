@@ -1,1 +1,1 @@
-https://codeload.github.com/Borber/nacos/zip/develop
+https://github.com/opencv/opencv/releases/download/4.4.0/opencv-4.4.0-dldt-2020.4-vc16-avx2.zip
