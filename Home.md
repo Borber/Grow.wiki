@@ -1,1 +1,1 @@
-https://github.com/opencv/opencv/releases/download/4.4.0/opencv-4.4.0-dldt-2020.4-vc16-avx2.zip
+https://download.lfd.uci.edu/pythonlibs/w3jqiv8s/GDAL-3.1.2-cp37-cp37m-win_amd64.whl
