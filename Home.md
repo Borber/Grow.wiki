@@ -1,1 +1,1 @@
-http://www.heishenhua.com/video/b1/gamesci_wukong.mp4
+http://hg.openjdk.java.net/jdk8u/jdk8u-dev/jdk/archive/2dd87e7b528f.zip
