@@ -1,1 +1,1 @@
-http://hg.openjdk.java.net/jdk8u/jdk8u-dev/jdk/archive/2dd87e7b528f.zip
+https://pipelines.actions.githubusercontent.com/glh755BYarfqfHqrHSMSseh7H3b7GNfzJGeEu1Lf8GgY7DVltx/_apis/pipelines/1/runs/451/signedartifactscontent?artifactName=legado%20apk&urlExpires=2020-08-29T13%3A24%3A19.7033369Z&urlSigningMethod=HMACV1&urlSignature=kYDICBw6ll0iCP77T4y4GVIzWZMxOOFAK9KA0GZdIjI%3D
