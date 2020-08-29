@@ -1,1 +1,1 @@
-https://pipelines.actions.githubusercontent.com/glh755BYarfqfHqrHSMSseh7H3b7GNfzJGeEu1Lf8GgY7DVltx/_apis/pipelines/1/runs/451/signedartifactscontent?artifactName=legado%20apk&urlExpires=2020-08-29T13%3A24%3A19.7033369Z&urlSigningMethod=HMACV1&urlSignature=kYDICBw6ll0iCP77T4y4GVIzWZMxOOFAK9KA0GZdIjI%3D
+https://github.com/fchollet/deep-learning-models/releases/download/v0.6/mobilenet_1_0_160_tf.h5
