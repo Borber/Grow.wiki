@@ -1,1 +1,1 @@
-https://github.com/PandaVPN/panda/releases/download/qt.v5.0.0/Panda5.0.0.AppImage
+https://login.oracle.com/oam/server/sso/auth_cred_submit
