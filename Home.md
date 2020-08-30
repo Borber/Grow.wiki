@@ -1,1 +1,1 @@
-https://download.oracle.com/otn/java/jdk/8u261-b12/a4634525489241b9a9e1aa73d9e118e6/jdk-8u261-linux-x64.tar.gz
+https://code.aliyun.com/kar/ojdk8-8u261/raw/7d4b7c1585a53866e6494d4ea457a0f99e59f3a1/jdk-8u261-linux-x64.tar.gz
