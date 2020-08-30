@@ -1,1 +1,1 @@
-https://login.oracle.com/oam/server/sso/auth_cred_submit
+https://download.oracle.com/otn/java/jdk/8u261-b12/a4634525489241b9a9e1aa73d9e118e6/jdk-8u261-linux-x64.tar.gz
