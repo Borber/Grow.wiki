@@ -1,1 +1,1 @@
-https://github.com/Borber/PublicPic1/archive/master.zip
+https://github.com/git-for-windows/git/releases/download/v2.28.0.windows.1/Git-2.28.0-64-bit.exe
