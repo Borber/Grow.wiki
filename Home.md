@@ -1,1 +1,1 @@
-https://github.com/git-for-windows/git/releases/download/v2.28.0.windows.1/Git-2.28.0-64-bit.exe
+https://download.pixelexperience.org/get/Q3dyNTgyNDJFL1lmTDhoQWQ1WUVKZ2FKWmRWay9ha1VaUGJaYnJ4V29NUW1WUHF3NFZIb21OYWlLcXRnalZCTG50ajUxTlAvS005cEovZkpsOG56Q1IwZ25tVWkrYjRrZjFDWjZnb0pjV0U9
