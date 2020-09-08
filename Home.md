@@ -1,1 +1,1 @@
-https://download.pixelexperience.org/get/Q3dyNTgyNDJFL1lmTDhoQWQ1WUVKZ2FKWmRWay9ha1VaUGJaYnJ4V29NUW1WUHF3NFZIb21OYWlLcXRnalZCTG50ajUxTlAvS005cEovZkpsOG56Q1IwZ25tVWkrYjRrZjFDWjZnb0pjV0U9
+https://github.com/geekxh/hello-algorithm/archive/master.zip
