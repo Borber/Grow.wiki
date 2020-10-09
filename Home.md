@@ -1,1 +1,1 @@
-https://github.com/geekxh/hello-algorithm/archive/master.zip
+https://launchpad.net/sikuli/sikulix/2.0.4/+download/sikulixide-2.0.4.jar
