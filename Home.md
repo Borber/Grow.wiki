@@ -1,1 +1,1 @@
-https://staruml.io/download/releases/StarUML-3.2.2.AppImage
+https://staruml.io/download/releases-v4/StarUML%20Setup%204.0.0.exe
