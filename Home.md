@@ -1,1 +1,1 @@
-https://down.xmm6su.com/20201001/zw_FUfJCPXRm.mp4
+https://staruml.io/download/releases/StarUML-3.2.2.AppImage
