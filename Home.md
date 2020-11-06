@@ -1,1 +1,1 @@
-https://staruml.io/download/releases-v4/StarUML%20Setup%204.0.0.exe
+https://github.com/lixuy/LTSC-Add-MicrosoftStore/archive/2019.zip
