@@ -1,1 +1,1 @@
-https://github.com/oldj/SwitchHosts/releases/download/v3.5.6/SwitchHosts._linux_x86_64_3.5.6.5551.AppImage
+https://github.com/Universebenzene/wps-office-fonts/archive/v1.0.tar.gz
