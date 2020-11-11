@@ -1,1 +1,1 @@
-https://github.com/Universebenzene/wps-office-fonts/archive/v1.0.tar.gz
+https://staruml.io/download/releases-v4/StarUML_4.0.0_amd64.deb
