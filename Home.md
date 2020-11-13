@@ -1,1 +1,1 @@
-https://github.com/shadowsocksrr/electron-ssr/releases/download/0.3.0-alpha.6/electron-ssr-0.3.0-alpha.6.AppImage
+https://staruml.io/download/releases-v4/StarUML_4.0.0_amd64.deb
