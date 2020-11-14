@@ -1,1 +1,1 @@
-https://staruml.io/download/releases-v4/StarUML_4.0.0_amd64.deb
+https://github.com/listen1/listen1_desktop/releases/download/v2.17.0/listen1_2.17.0_linux_x86_64.AppImage
