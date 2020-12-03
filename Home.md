@@ -1,1 +1,1 @@
-https://www.aixdzs.com/down?id=121348&p=4
+ftp://public.dhe.ibm.com/software/rational/rose_7004/600811201-8.tar.gz
