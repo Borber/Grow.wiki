@@ -1,1 +1,1 @@
-https://github.com/xausky/DockerRegisterCloud/releases/download/v1.5.0/drc-client-linux.AppImage
+https://github.com/listen1/listen1_desktop/releases/download/v2.17.1/listen1_2.17.1_linux_x86_64.AppImage
