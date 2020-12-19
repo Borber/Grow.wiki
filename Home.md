@@ -1,1 +1,1 @@
-https://github.com/listen1/listen1_desktop/releases/download/v2.17.1/listen1_2.17.1_linux_x86_64.AppImage
+https://github.com/zenghongtu/PPet/archive/v1.2.1.tar.gz
