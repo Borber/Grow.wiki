@@ -1,1 +1,1 @@
-https://github.com/zenghongtu/PPet/archive/v1.2.1.tar.gz
+https://github.com/RMPR/atbswp/releases/download/v0.1/atbswp-linux.zip
