@@ -1,1 +1,1 @@
-https://bootstrapstudio.io/releases/desktop/5.5.1/Bootstrap%20Studio.AppImage
+http://dl.font.im/Poppins.zip
