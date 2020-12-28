@@ -1,1 +1,1 @@
-https://github.com/RMPR/atbswp/releases/download/v0.1/atbswp-linux.zip
+https://bootstrapstudio.io/releases/desktop/5.5.1/Bootstrap%20Studio.AppImage
