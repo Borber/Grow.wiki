@@ -1,1 +1,1 @@
-http://mirrors.cqu.edu.cn/clannad/clannad/01.mp4
+https://dffd.bay12games.com/download.php?id=13244&f=LinuxLNP-0.47.04-r1.tar.gz
