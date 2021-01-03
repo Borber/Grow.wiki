@@ -1,1 +1,1 @@
-https://dffd.bay12games.com/download.php?id=13244&f=LinuxLNP-0.47.04-r1.tar.gz
+https://github.com/JetBrains/JetBrainsRuntime/archive/jb11_0_9_1-b63.tar.gz
