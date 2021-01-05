@@ -1,1 +1,1 @@
-https://fossies.org/linux/www/electron-v10.2.0-linux-x64.zip
+https://github.com/GitSquared/edex-ui/releases/download/v2.2.5/eDEX-UI-Linux-x86_64.AppImage
