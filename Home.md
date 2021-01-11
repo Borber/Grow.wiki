@@ -1,1 +1,1 @@
-https://github.com/felixonmars/fcitx5-pinyin-zhwiki/releases/download/0.2.2/zhwiki-20210101.dict.yaml
+https://raw.githubusercontent.com/Iorest/rime-dict/master/%E7%94%B5%E8%84%91%E8%AF%8D%E6%B1%87/luna_pinyin.computer.dict.yaml
