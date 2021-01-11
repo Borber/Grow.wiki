@@ -1,1 +1,1 @@
-https://raw.githubusercontent.com/Iorest/rime-dict/master/%E7%94%B5%E8%84%91%E8%AF%8D%E6%B1%87/luna_pinyin.computer.dict.yaml
+https://raw.githubusercontent.com/Iorest/rime-dict/master/%E4%B8%AD%E8%8B%B1%E6%B7%B7%E5%90%88%E8%AF%8D%E6%9D%A1/luna_pinyin.cn_en.dict.yaml
