@@ -1,1 +1,1 @@
-https://github.com/FelisCatus/SwitchyOmega/releases/download/v2.5.20/SwitchyOmega_Chromium.crx
+https://de.linuxgame.cn/%E6%AD%BB%E4%BA%A1%E7%BB%86%E8%83%9E/Dead%20Cells_1.2.10.appimage
