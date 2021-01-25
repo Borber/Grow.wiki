@@ -1,1 +1,1 @@
-https://de.linuxgame.cn/%E6%AD%BB%E4%BA%A1%E7%BB%86%E8%83%9E/Dead%20Cells_1.2.10.appimage
+https://raw.githubusercontent.com/repeats/Repeat/master/libs/SimpleNativeHooks_0_0_4.jar
