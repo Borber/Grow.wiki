@@ -1,1 +1,1 @@
-https://raw.githubusercontent.com/repeats/Repeat/master/libs/SimpleNativeHooks_0_0_4.jar
+https://github.com/CoatiSoftware/Sourcetrail/releases/download/2020.4.35/Sourcetrail_2020_4_35_Linux_64bit.tar.gz
