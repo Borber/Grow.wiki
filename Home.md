@@ -1,1 +1,1 @@
-https://github.com/CoatiSoftware/Sourcetrail/releases/download/2020.4.35/Sourcetrail_2020_4_35_Linux_64bit.tar.gz
+https://github.com/ET-Team/EnigTech2/releases/download/v1.5.3/EnigTech2-1.5.3-Server.zip
