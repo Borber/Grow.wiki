@@ -1,1 +1,1 @@
-https://github.com/ET-Team/EnigTech2/releases/download/v1.5.3/EnigTech2-1.5.3-Server.zip
+https://github.com/ET-Team/EnigTech2/releases/download/v1.5.3/EnigTech2-1.5.3.zip
