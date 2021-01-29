@@ -1,1 +1,1 @@
-https://github.com/ET-Team/EnigTech2/releases/download/v1.5.3/EnigTech2-1.5.3.zip
+https://github.com/listen1/listen1_desktop/releases/download/v2.17.9/listen1_2.17.9_linux_x86_64.AppImage
