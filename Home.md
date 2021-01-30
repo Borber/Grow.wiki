@@ -1,1 +1,1 @@
-https://github.com/listen1/listen1_desktop/releases/download/v2.17.9/listen1_2.17.9_linux_x86_64.AppImage
+https://github.com/logseq/logseq/releases/download/0.0.5.2/logseq-linux-x64-0.0.5.2.zip
