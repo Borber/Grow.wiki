@@ -1,1 +1,1 @@
-https://download.anydesk.com/linux/anydesk-6.1.0-amd64.tar.gz
+https://github.com/logseq/logseq/releases/download/0.0.5.2/logseq-linux-x64-0.0.5.2.zip
