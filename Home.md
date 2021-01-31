@@ -1,1 +1,1 @@
-https://github.com/logseq/logseq/releases/download/0.0.5.2/logseq-linux-x64-0.0.5.2.zip
+https://de.linuxgame.cn/%E5%BC%82%E6%98%9F%E5%B7%A5%E5%8E%82/factorio_1.0.0_amd64.appimage
