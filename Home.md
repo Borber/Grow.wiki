@@ -1,1 +1,1 @@
-https://de.linuxgame.cn/%E5%BC%82%E6%98%9F%E5%B7%A5%E5%8E%82/factorio_1.0.0_amd64.appimage
+https://innovationdilation.com/indigrid-setup.exe
