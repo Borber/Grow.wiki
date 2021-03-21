@@ -1,1 +1,1 @@
-https://innovationdilation.com/indigrid-setup.exe
+https://github.com/athensresearch/athens/releases/download/v1.0.0-beta.60/Athens-1.0.0-beta.60.AppImage
