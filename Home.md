@@ -1,1 +1,1 @@
-https://github.com/athensresearch/athens/releases/download/v1.0.0-beta.60/Athens-1.0.0-beta.60.AppImage
+https://github.com/mattermost/focalboard/releases/download/v0.6.1/focalboard-linux.tar.gz
