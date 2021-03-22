@@ -1,1 +1,1 @@
-https://github.com/mattermost/focalboard/releases/download/v0.6.1/focalboard-linux.tar.gz
+https://gitlab.archlinux.org/archlinux/arch-boxes/-/jobs/17804/artifacts/raw/output/Arch-Linux-x86_64-virtualbox-20210322.17804.box
