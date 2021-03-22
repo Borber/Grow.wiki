@@ -1,1 +1,1 @@
-https://gitlab.archlinux.org/archlinux/arch-boxes/-/jobs/17804/artifacts/raw/output/Arch-Linux-x86_64-virtualbox-20210322.17804.box
+https://download.virtualbox.org/virtualbox/6.1.18/VirtualBox-6.1.18-142142-Win.exe
