@@ -1,1 +1,1 @@
-http://xn--jxsa73oew1c.xn--yet272jqrg.xn--6qq986b3xl/%E6%88%91%E5%B0%B1%E6%98%AF%E5%9E%83%E5%9C%BE.mkv
+https://repo.anaconda.com/archive/Anaconda3-2020.11-Windows-x86_64.exe
