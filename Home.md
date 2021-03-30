@@ -1,1 +1,1 @@
-https://github.com/balena-io/etcher/releases/download/v1.5.116/balena-etcher-electron-1.5.116-linux-x64.zip?d_id=c2a75a8c-b809-46e0-ae75-35924868c60eR
+https://github.com/balena-io/etcher/releases/download/v1.5.116/balena-etcher-electron-1.5.116-linux-x64.zip
