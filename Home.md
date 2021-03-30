@@ -1,1 +1,1 @@
-https://repo.anaconda.com/archive/Anaconda3-2020.11-Windows-x86_64.exe
+https://download.fydeos.io/FydeOS_PC_v11.4-stable.img.xz
