@@ -1,1 +1,1 @@
-https://github.com/balena-io/etcher/releases/download/v1.5.116/balena-etcher-electron-1.5.116-linux-x64.zip
+https://download.pixelexperience.org/changelog/polaris/PixelExperience_Plus_polaris-11.0-20210514-0428-OFFICIAL.zip/
