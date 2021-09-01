@@ -1,1 +1,1 @@
-https://download.pixelexperience.org/changelog/polaris/PixelExperience_Plus_polaris-11.0-20210514-0428-OFFICIAL.zip/
+https://staruml.io/download/releases-v4/StarUML%20Setup%204.0.1.exe
