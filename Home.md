@@ -1,1 +1,1 @@
-https://staruml.io/download/releases-v4/StarUML%20Setup%204.0.1.exe
+https://github.com/zulip/zulip-desktop/releases/download/v5.8.1/Zulip-5.8.1-x64.msi
