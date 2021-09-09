@@ -1,1 +1,1 @@
-https://app.vagrantup.com/archlinux/boxes/archlinux/versions/20210906.33805/providers/virtualbox.box
+https://releases.hashicorp.com/vagrant/2.2.18/vagrant_2.2.18_x86_64.msi
