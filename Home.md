@@ -1,1 +1,1 @@
-https://github.com/zulip/zulip-desktop/releases/download/v5.8.1/Zulip-5.8.1-x64.msi
+https://app.vagrantup.com/archlinux/boxes/archlinux/versions/20210906.33805/providers/virtualbox.box
