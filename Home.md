@@ -1,1 +1,1 @@
-https://releases.hashicorp.com/vagrant/2.2.18/vagrant_2.2.18_x86_64.msi
+https://code.visualstudio.com/docs/?dv=win64&build=insiders
