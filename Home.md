@@ -1,1 +1,1 @@
-https://code.visualstudio.com/docs/?dv=win64&build=insiders
+https://www.dropbox.com/downloading?src=index&full=1
