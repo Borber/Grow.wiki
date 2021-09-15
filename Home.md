@@ -1,1 +1,1 @@
-https://www.dropbox.com/downloading?src=index&full=1
+https://www.dropbox.com/download?full=1&plat=win
