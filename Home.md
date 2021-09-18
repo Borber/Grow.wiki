@@ -1,1 +1,1 @@
-https://github.com/kovidgoyal/calibre/releases/download/v5.27.0/calibre-64bit-5.27.0.msi
+https://dev.mysql.com/get/Downloads/MySQL-8.0/mysql-8.0.26-winx64.zip
