@@ -1,1 +1,1 @@
-https://www.dropbox.com/download?full=1&plat=win
+https://www.fosshub.com/Calibre.html/calibre-64bit-5.27.0.msi
