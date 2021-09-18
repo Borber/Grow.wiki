@@ -1,1 +1,1 @@
-https://www.fosshub.com/Calibre.html/calibre-64bit-5.27.0.msi
+https://github.com/kovidgoyal/calibre/releases/download/v5.27.0/calibre-64bit-5.27.0.msi
