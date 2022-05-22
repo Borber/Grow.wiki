@@ -1,1 +1,1 @@
-https://dev.mysql.com/get/Downloads/MySQL-8.0/mysql-8.0.26-winx64.zip
+https://zh.hu1lib.vip/dl/13855264/119496
