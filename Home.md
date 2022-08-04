@@ -1,1 +1,1 @@
-https://www.dropbox.com/s/wwnfnu441w1ec9p/wiki-articles.json.bz2
+https://www.dropbox.com/s/wwnfnu441w1ec9p/wiki-articles.json.bz2 
