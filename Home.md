@@ -1,1 +1,1 @@
-https://uce1fba70ae8db28b3d346363399.dl.dropboxusercontent.com/cd/0/get/BqW2YG1_XQoRYnofUyZ8gEh_mRFd_ktoXQM6M5WCqIU1a6aUPCJl8krrbTvmR0tmyUFi42t9xR_EeonvutEDzmpS-PkAYGSkfZSKLTth1JhmjmLKC0HRmmBHjKxpu7mSBsRXCnsxJg3HpnzXWsC7LOFpklBHaeo8RZ6paaV6tbw_WQ/file?_download_id=6402210877075041727472781412282138124483464240699545451626174397&_notify_domain=www.dropbox.com&dl=1
+https://www.dropbox.com/s/wwnfnu441w1ec9p/wiki-articles.json.bz2?dl=1
