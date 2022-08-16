@@ -1,1 +1,1 @@
-https://www.dropbox.com/s/wwnfnu441w1ec9p/wiki-articles.json.bz2 
+https://github.com/Manjaro-Sway/manjaro-sway/releases/download/202208140342/manjaro-sway-21.3.2-minimal-220814-linux515.iso
