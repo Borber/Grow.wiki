@@ -1,1 +1,1 @@
-https://github.com/Manjaro-Sway/manjaro-sway/releases/download/202208140342/manjaro-sway-21.3.2-minimal-220814-linux515.iso
+https://getpublii.com/download/Publii-0.40.2.exe
