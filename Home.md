@@ -1,1 +1,1 @@
-https://getpublii.com/download/Publii-0.40.2.exe
+https://udomain.dl.sourceforge.net/project/qbittorrent/qbittorrent-win32/qbittorrent-4.4.5/qbittorrent_4.4.5_x64_setup.exe
