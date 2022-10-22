@@ -1,1 +1,1 @@
-https://az764295.vo.msecnd.net/stable/d045a5eda657f4d7b676dedbfa7aab8207f8a075/VSCodeUserSetup-x64-1.72.2.exe
+https://dl.elv.sh/windows-amd64/elvish-v0.18.0.zip
